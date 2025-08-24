@@ -1,0 +1,19 @@
+body {
+    width: 300px;
+    font-family: Arial;
+    padding: 10px;
+  }
+  #highlightList {
+    max-height: 200px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+  }
+  .highlight-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    background: #f4f4f4;
+    margin: 5px 0;
+    border-radius: 5px;
+  }
+  
